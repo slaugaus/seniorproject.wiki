@@ -1,5 +1,10 @@
 # Windows  
 1. Download `BulletHeck_windows.zip` from [here](https://github.com/slaugaus/seniorproject/releases).  
+2. Locate the file in the folder you downloaded it to.
+3. Right-click it and choose `Extract All...`
+4. Keep the default settings and click `Extract`
+5. Double-click `Bullet Heck.exe` and wait.
+6. [[How to Play|How-to-Play]]
 # Mac  
 See [[Mac Install Instructions|Mac-Install-Instructions]].  
 # Linux  
