@@ -1,0 +1,34 @@
+Kill enemies to get points! Collect powerups! Don't get hit! <br>
+(Specifically, don't let anything touch the red circle on your ship.) <br>
+If you get stuck while moving, you're holding down too many buttons. Try pressing the autofire button. <br>
+Controls:
+{| class="wikitable"
+! Keyboard
+! Xbox controller (default)
+! Action
+|-
+| Arrow keys
+| Analog stick, d-pad
+| Move
+|-
+| Z, Spacebar
+| A
+| Hold to fire bullets
+|-
+| X
+| X
+| Dodge Mode
+(go faster, but you can't shoot)
+|-
+| A
+| Y
+| Press to fire bullets automatically
+|-
+| Z, Spacebar (while autofire is enabled)
+| A
+| Don't fire bullets
+|-
+| Escape
+| Start (☰)
+| Pause or unpause
+|}
