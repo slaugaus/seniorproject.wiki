@@ -1,1 +1,2 @@
-Welcome to the seniorproject wiki!
+Welcome to the wiki!  
+You're probably looking for the [[Install Instructions|Install-Instructions]].
