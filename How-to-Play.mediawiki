@@ -1,7 +1,8 @@
-Kill enemies to get points! Collect powerups! Don't get hit! <br>
-(Specifically, don't let anything touch the red circle on your ship.) <br>
-If you get stuck while moving, you're holding down too many buttons. Try pressing the autofire button. <br>
-Controls:
+* Kill enemies to get points! Collect powerups! Don't get hit! <br>
+** (Specifically, don't let anything touch the red circle on your ship.) <br>
+* If you get stuck while moving, you're holding down too many buttons. Try pressing the autofire button. <br>
+----
+'''Controls:'''
 {| class="wikitable"
 ! Keyboard
 ! Xbox controller (default)
