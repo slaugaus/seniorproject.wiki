@@ -1,23 +1,23 @@
 1. Go to https://www.python.org.  
 2. Download Python 3.6.5 (or whatever the current Python 3 version is).  
-![mac01](../../raw/master/wiki_images/mac01.png)  
+![mac01](../raw/master/wiki_images/mac01.png)  
 3. Double-click the `.pkg` file you just downloaded.  
-![mac02](../../raw/master/wiki_images/mac02.png)  
+![mac02](../raw/master/wiki_images/mac02.png)  
 4. Install Python.  
-![mac03](../../raw/master/wiki_images/mac03.png)  
+![mac03](../raw/master/wiki_images/mac03.png)  
 5. When the installer finishes, you should see this folder:  
-![mac04](../../raw/master/wiki_images/mac04.png)  
+![mac04](../raw/master/wiki_images/mac04.png)  
 6. Open the terminal (look for it in Launchpad).  
-![mac06](../../raw/master/wiki_images/mac06.png)  
+![mac06](../raw/master/wiki_images/mac06.png)  
 7. Type in `pip3 install pygame` and press Return. Wait for it to complete.  
-![mac07](../../raw/master/wiki_images/mac07.png)  
-8. Download `BulletHeck_source.zip` from [here](../../releases)  
+![mac07](../raw/master/wiki_images/mac07.png)  
+8. Download `BulletHeck_source.zip` from [here](../releases)  
 9. Double-click to open it.  
-![mac05](../../raw/master/wiki_images/mac05.png)  
+![mac05](../raw/master/wiki_images/mac05.png)  
 10. Double-click `BulletHeck.py`.  
-![mac08](../../raw/master/wiki_images/mac08.png)  
+![mac08](../raw/master/wiki_images/mac08.png)  
 11. IDLE will open. Press F5 to play!  
-![mac09](../../raw/master/wiki_images/mac09.png)  
+![mac09](../raw/master/wiki_images/mac09.png)  
 (The launcher will open behind the shell window, so click on it.)  
-![mac10](../../raw/master/wiki_images/mac10.png)  
+![mac10](../raw/master/wiki_images/mac10.png)  
 12. [[How to Play|How-to-Play]]
