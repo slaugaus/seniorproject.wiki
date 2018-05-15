@@ -11,7 +11,7 @@
 ![mac06](../raw/master/wiki_images/mac06.png)  
 7. Type in `pip3 install pygame` and press Return. Wait for it to complete.  
 ![mac07](../raw/master/wiki_images/mac07.png)  
-8. Download `BulletHeck_source.zip` from [here](../releases)  
+8. Download `BulletHeck_py.zip` from [here](../releases)  
 9. Double-click to open it.  
 ![mac05](../raw/master/wiki_images/mac05.png)  
 10. Double-click `BulletHeck.py`.  
